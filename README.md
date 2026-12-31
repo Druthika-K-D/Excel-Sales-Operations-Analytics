@@ -55,7 +55,7 @@ Applied RANK.EQ, running totals, TEXTJOIN, LARGE, INDEX/MATCH, and MAXIFS to ide
 ## Project File
 The completed Excel workbook is available in this repository:
 
-**Druthika_KD_Excel_Sales_Operations_Analytics.xlsx**
+**Excel_Sales_Operations_Analytics_Druthika.xlsx**
 
 ## Conclusion
 This project provided practical experience in using Microsoft Excel for sales operations analytics. It strengthened my understanding of data cleaning, lookup functions, aggregation, PivotTables, and advanced formulas for extracting useful insights from business data.
